@@ -1,0 +1,11 @@
+subject,model,band,n_trials,folds,status,acc_mean,acc_std,kappa_mean,kappa_std,time_s
+A01T,csp_lda,"(8, 30)",273,5,ok,0.7877,0.0431,0.7170,0.0574,4.3619
+A01T,fbcsp_svm,None,273,5,ok,0.7879,0.0560,0.7174,0.0746,48.2636
+A01T,riemann_ts_lr,"(8, 30)",273,5,ok,0.8205,0.0216,0.7606,0.0288,1.1388
+A01T,eegnet,"(4, 40)",273,5,skipped: PyTorch is not usable: dlopen(/Users/thanaphumi/opt/anaconda3/lib/python3.9/site,,,,,
+A01T,shallow_convnet,"(4, 40)",273,5,skipped: PyTorch is not usable: dlopen(/Users/thanaphumi/opt/anaconda3/lib/python3.9/site,,,,,
+A04T,csp_lda,"(8, 30)",262,5,ok,0.5002,0.0314,0.3335,0.0415,4.6071
+A04T,fbcsp_svm,None,262,5,ok,0.4928,0.0643,0.3226,0.0865,42.7260
+A04T,riemann_ts_lr,"(8, 30)",262,5,ok,0.5265,0.0314,0.3685,0.0412,1.0590
+A04T,eegnet,"(4, 40)",262,5,skipped: PyTorch is not usable: dlopen(/Users/thanaphumi/opt/anaconda3/lib/python3.9/site,,,,,
+A04T,shallow_convnet,"(4, 40)",262,5,skipped: PyTorch is not usable: dlopen(/Users/thanaphumi/opt/anaconda3/lib/python3.9/site,,,,,
